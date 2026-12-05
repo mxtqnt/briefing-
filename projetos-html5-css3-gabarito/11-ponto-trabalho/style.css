@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FFFFFF;
+  color: #222222;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.topo {
+  border-bottom: 3px solid #BF360C;
+  padding: 24px 0;
+  margin-bottom: 28px;
+}
+
+.topo h1 {
+  color: #BF360C;
+}
+
+.secao {
+  margin-bottom: 32px;
+}
+
+.secao h2 {
+  color: #BF360C;
+  margin-bottom: 12px;
+}
+
+.galeria-simples {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.foto-box {
+  border: 1px solid #CCCCCC;
+  padding: 12px;
+}
+
+.placeholder-img {
+  background-color: #F3E5E0;
+  border: 1px solid #BF360C;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #BF360C;
+  margin-bottom: 8px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #CCCCCC;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #BF360C;
+  color: #FFFFFF;
+}
+
+.rodape {
+  background-color: #222222;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 30px;
+}
+
+@media (max-width: 650px) {
+  .galeria-simples {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GuiaBash - Comandos Linux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pagina">
+    <header class="topo">
+      <h1>GuiaBash: Referência Rápida Linux</h1>
+      <p>Comandos essenciais de terminal para estudantes de Análise e Desenvolvimento de Sistemas</p>
+      <nav class="menu-categorias">
+        <a href="#arquivos">Arquivos e Diretórios</a>
+        <a href="#permissoes">Permissões</a>
+        <a href="#redes">Redes</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="arquivos" class="categoria">
+        <h2>1. Arquivos e Diretórios</h2>
+        <p>Listar arquivos detalhados e criar pastas:</p>
+        <pre><code>$ ls -la
+$ mkdir projetos_web
+$ cd projetos_web
+$ touch index.html style.css</code></pre>
+      </section>
+
+      <section id="permissoes" class="categoria">
+        <h2>2. Permissões de Acesso</h2>
+        <p>Alterar permissão de execução de um script shell:</p>
+        <pre><code>$ chmod +x deploy.sh
+$ chmod 755 script.sh
+$ chown usuario:grupo arquivo.txt</code></pre>
+      </section>
+
+      <section id="redes" class="categoria">
+        <h2>3. Diagnóstico de Redes</h2>
+        <p>Verificar conectividade, endereço IP e portas abertas:</p>
+        <pre><code>$ ping -c 4 google.com
+$ ip addr show
+$ ss -tuln</code></pre>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>GuiaBash Documentação Aberta - Referência para Terminal Linux</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentação Técnica — Guia Completo HTML5 e CSS3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border-radius: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFFFFF;
+      color: #000000;
+      line-height: 1.65;
+      padding: 28px 20px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    header {
+      border: 2px solid #000000;
+      padding: 24px;
+      margin-bottom: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .nav-topo {
+      display: flex;
+      gap: 10px;
+    }
+
+    .nav-topo a {
+      background-color: #000000;
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 2px solid #000000;
+    }
+
+    .nav-topo a:hover {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+
+    .indice {
+      border: 2px solid #000000;
+      padding: 18px 22px;
+      margin-bottom: 28px;
+    }
+
+    .indice h2 {
+      font-size: 16px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .indice ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      font-size: 13px;
+    }
+
+    .indice a {
+      color: #000000;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    .topico {
+      border: 2px solid #000000;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .topico h2 {
+      font-size: 19px;
+      font-weight: 700;
+      background-color: #000000;
+      color: #FFFFFF;
+      padding: 8px 14px;
+      margin: -24px -24px 18px -24px;
+      text-transform: uppercase;
+    }
+
+    .item-guia {
+      border-bottom: 1px solid #000000;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+    }
+
+    .item-guia:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+      margin-bottom: 0;
+    }
+
+    .item-guia h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .item-guia p {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    pre {
+      border: 1px solid #000000;
+      background-color: #FFFFFF;
+      padding: 12px 14px;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+      line-height: 1.45;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 13px;
+    }
+
+    th, td {
+      border: 1px solid #000000;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+
+    footer {
+      border-top: 2px solid #000000;
+      padding-top: 16px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 768px) {
+      .indice ul {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Manual Técnico de HTML5 e CSS3</h1>
+        <p>Referência completa de marcação semântica, formulários, tabelas, layouts e estilização.</p>
+      </div>
+      <nav class="nav-topo">
+        <a href="inicial.html">Código Esqueleto</a>
+      </nav>
+    </header>
+
+    <nav class="indice">
+      <h2>Índice Rápido de Recursos</h2>
+      <ul>
+        <li><a href="#sec-estrutura">1. Estrutura Básica, Doctype e Metadados</a></li>
+        <li><a href="#sec-semantica">2. Tags Semânticas e Modelos de Conteúdo</a></li>
+        <li><a href="#sec-texto">3. Títulos, Listas, Código e Separadores</a></li>
+        <li><a href="#sec-links">4. Links de Navegação, E-mail e Telefone</a></li>
+        <li><a href="#sec-imagens">5. Imagens, Legendas e Atributo Alt</a></li>
+        <li><a href="#sec-tabelas">6. Tabelas Estruturadas e Zebradas</a></li>
+        <li><a href="#sec-formularios">7. Formulários, Inputs e Validação HTML5</a></li>
+        <li><a href="#sec-interativos">8. Acordeão Nativo (Details e Summary)</a></li>
+        <li><a href="#sec-css-base">9. Box Model, Variáveis CSS e Cores</a></li>
+        <li><a href="#sec-layout">10. Flexbox, CSS Grid e Responsividade</a></li>
+        <li><a href="#sec-boas-praticas">11. Atributos Descontinuados e Padrão W3C</a></li>
+      </ul>
+    </nav>
+
+    <!-- 1. ESTRUTURA BÁSICA -->
+    <section id="sec-estrutura" class="topico">
+      <h2>1. Estrutura Básica, Doctype e Metadados</h2>
+
+      <div class="item-guia">
+        <h3>1.1 Declaração DOCTYPE do HTML5</h3>
+        <p>O <code>&lt;!DOCTYPE html&gt;</code> deve ser obrigatoriamente a primeira linha do documento antes da tag <code>&lt;html&gt;</code>. Ele não é uma tag HTML, mas uma instrução para o navegador utilizar o modo padrão de renderização do HTML5.</p>
+        <pre>&lt;!DOCTYPE html&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>1.2 Elemento Raiz e Idioma do Documento (lang)</h3>
+        <p>A tag <code>&lt;html&gt;</code> envolve toda a árvore de elementos da página. O atributo <code>lang="pt-BR"</code> informa aos navegadores, leitores de tela e mecanismos de busca qual é o idioma principal do texto.</p>
+        <pre>&lt;html lang="pt-BR"&gt;
+  ...
+&lt;/html&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>1.3 Codificação de Caracteres (UTF-8) e Viewport</h3>
+        <p>Dentro do <code>&lt;head&gt;</code> (onde ficam os metadados invisíveis ao usuário), inclua <code>&lt;meta charset="UTF-8"&gt;</code> para suportar acentuação e caracteres Unicode, além da tag <code>viewport</code> para adaptação correta em telas de celulares.</p>
+        <pre>&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Nome da Página&lt;/title&gt;
+&lt;/head&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>1.4 Vinculação de Folha de Estilo Externa (CSS)</h3>
+        <p>Para separar a estrutura (HTML) da apresentação visual (CSS), utilize a tag <code>&lt;link&gt;</code> dentro do <code>&lt;head&gt;</code> com o atributo <code>rel="stylesheet"</code> apontando para o arquivo <code>.css</code>.</p>
+        <pre>&lt;link rel="stylesheet" href="style.css"&gt;</pre>
+      </div>
+    </section>
+
+    <!-- 2. SEMÂNTICA HTML5 -->
+    <section id="sec-semantica" class="topico">
+      <h2>2. Tags Semânticas e Modelos de Conteúdo</h2>
+
+      <div class="item-guia">
+        <h3>2.1 Elementos de Linha (Inline) vs. Elementos de Bloco (Block)</h3>
+        <p><strong>Elementos de linha</strong> (como <code>&lt;a&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;span&gt;</code>) marcam trechos internos e não iniciam nova linha; eles nunca devem conter elementos de bloco dentro de si. <strong>Elementos de bloco</strong> (como <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;header&gt;</code>) funcionam como caixas estruturais que dividem o layout.</p>
+      </div>
+
+      <div class="item-guia">
+        <h3>2.2 Cabeçalho (&lt;header&gt;) e Navegação (&lt;nav&gt;)</h3>
+        <p>O elemento <code>&lt;header&gt;</code> representa o bloco introdutório da página ou de uma seção (contendo logotipo, título principal e subtítulo). O elemento <code>&lt;nav&gt;</code> agrupa os links principais de navegação do site.</p>
+        <pre>&lt;header&gt;
+  &lt;h1&gt;Nome da Marca&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#sobre"&gt;Sobre&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#servicos"&gt;Serviços&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#contato"&gt;Contato&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>2.3 Conteúdo Principal (&lt;main&gt;) e Seções (&lt;section&gt;)</h3>
+        <p>A tag <code>&lt;main&gt;</code> delimita o conteúdo central e exclusivo do documento (deve existir apenas uma visível por página). Dentro dela, utilize <code>&lt;section&gt;</code> para dividir assuntos temáticos distintos, cada um com seu próprio cabeçalho (<code>&lt;h2&gt;</code>).</p>
+        <pre>&lt;main&gt;
+  &lt;section id="sobre"&gt;
+    &lt;h2&gt;Quem Somos&lt;/h2&gt;
+    &lt;p&gt;Texto explicativo da seção.&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>2.4 Artigos Independentes (&lt;article&gt;) e Barra Lateral (&lt;aside&gt;)</h3>
+        <p>Use <code>&lt;article&gt;</code> para conteúdos independentes e reutilizáveis, como cards de projetos, notícias ou blocos de serviços. Use <code>&lt;aside&gt;</code> para conteúdos complementares relacionados ao entorno, como barras laterais com horários, avisos ou links auxiliares.</p>
+        <pre>&lt;article&gt;
+  &lt;h3&gt;Título do Card ou Projeto&lt;/h3&gt;
+  &lt;p&gt;Descrição detalhada do item.&lt;/p&gt;
+&lt;/article&gt;
+
+&lt;aside&gt;
+  &lt;h3&gt;Horário de Atendimento&lt;/h3&gt;
+  &lt;p&gt;Segunda a Sexta, das 08h às 18h.&lt;/p&gt;
+&lt;/aside&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>2.5 Rodapé (&lt;footer&gt;) e Informações de Endereço (&lt;address&gt;)</h3>
+        <p>O elemento <code>&lt;footer&gt;</code> marca o rodapé da página ou seção, contendo direitos autorais e informações institucionais. Para marcar endereços físicos, telefones e e-mails de contato do responsável pelo documento, utilize a tag semântica <code>&lt;address&gt;</code>.</p>
+        <pre>&lt;footer&gt;
+  &lt;address&gt;
+    Rua Exemplo, nº 100 - Centro&lt;br&gt;
+    Telefone: (62) 3300-0000
+  &lt;/address&gt;
+  &lt;p&gt;&amp;copy; 2026 - Todos os direitos reservados.&lt;/p&gt;
+&lt;/footer&gt;</pre>
+      </div>
+    </section>
+
+    <!-- 3. TÍTULOS, LISTAS E CÓDIGO -->
+    <section id="sec-texto" class="topico">
+      <h2>3. Títulos, Listas, Código e Separadores</h2>
+
+      <div class="item-guia">
+        <h3>3.1 Hierarquia de Títulos (&lt;h1&gt; a &lt;h6&gt;)</h3>
+        <p>Organize o conteúdo respeitando a ordem hierárquica: <code>&lt;h1&gt;</code> para o título principal da página, <code>&lt;h2&gt;</code> para títulos de seções e <code>&lt;h3&gt;</code> para subseções ou títulos de cards. Nunca pule níveis apenas para alterar o tamanho da fonte.</p>
+      </div>
+
+      <div class="item-guia">
+        <h3>3.2 Ênfase Semântica (&lt;strong&gt; e &lt;em&gt;)</h3>
+        <p>Utilize <code>&lt;strong&gt;</code> para indicar forte importância no texto (renderizado em negrito) e <code>&lt;em&gt;</code> para ênfase ou termos técnicos/estrangeiros (renderizado em itálico). Evite usar <code>&lt;b&gt;</code> ou <code>&lt;i&gt;</code> para dar destaque importante.</p>
+        <pre>&lt;p&gt;&lt;strong&gt;Carga Horária:&lt;/strong&gt; 24 horas presenciais.&lt;/p&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>3.3 Listas Não Ordenadas (&lt;ul&gt;) e Ordenadas (&lt;ol&gt;)</h3>
+        <p>Use <code>&lt;ul&gt;</code> com itens <code>&lt;li&gt;</code> quando a ordem dos elementos não alterar o sentido (ex.: lista de benefícios, habilidades ou regras). Use <code>&lt;ol&gt;</code> quando houver sequência lógica ou cronológica (ex.: passo a passo, etapas de consultoria ou cronograma de aulas).</p>
+        <pre>&lt;ul&gt;
+  &lt;li&gt;Item sem ordem obrigatória&lt;/li&gt;
+  &lt;li&gt;Outro item da lista&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Primeiro passo do processo&lt;/li&gt;
+  &lt;li&gt;Segundo passo do processo&lt;/li&gt;
+&lt;/ol&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>3.4 Blocos de Código (&lt;pre&gt; e &lt;code&gt;)</h3>
+        <p>Para exibir comandos de terminal ou trechos de código-fonte preservando quebras de linha e espaços exatos, combine a tag <code>&lt;pre&gt;</code> (texto pré-formatado) envolvendo a tag <code>&lt;code&gt;</code>.</p>
+        <pre>&lt;pre&gt;&lt;code&gt;$ ls -la
+$ mkdir projetos_web
+$ cd projetos_web&lt;/code&gt;&lt;/pre&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>3.5 Linha Divisória Temática (&lt;hr&gt;)</h3>
+        <p>No HTML5, o elemento <code>&lt;hr&gt;</code> representa uma quebra temática entre parágrafos ou seções. Estilize sua espessura e cor via CSS usando <code>border-top</code>.</p>
+        <pre>&lt;hr&gt;</pre>
+      </div>
+    </section>
+
+    <!-- 4. LINKS -->
+    <section id="sec-links" class="topico">
+      <h2>4. Links de Navegação, E-mail e Telefone</h2>
+
+      <div class="item-guia">
+        <h3>4.1 Âncoras Internas na Mesma Página</h3>
+        <p>Para criar um menu que rola até uma seção específica da página, atribua um atributo <code>id</code> único na seção de destino e aponte o atributo <code>href="#id-da-secao"</code> no link <code>&lt;a&gt;</code>.</p>
+        <pre>&lt;a href="#contato"&gt;Ir para Contato&lt;/a&gt;
+...
+&lt;section id="contato"&gt;...&lt;/section&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>4.2 Links Externos em Nova Aba</h3>
+        <p>Para abrir sites externos (como GitHub ou LinkedIn) em uma nova aba sem fechar o site atual, adicione <code>target="_blank"</code> e <code>rel="noopener noreferrer"</code>.</p>
+        <pre>&lt;a href="https://github.com" target="_blank" rel="noopener noreferrer"&gt;Meu GitHub&lt;/a&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>4.3 Links Diretos para E-mail (mailto:) e Telefone (tel:)</h3>
+        <p>Utilize o prefixo <code>mailto:</code> no atributo <code>href</code> para abrir o aplicativo de e-mail do usuário e <code>tel:</code> para iniciar chamadas telefônicas diretamente no celular.</p>
+        <pre>&lt;a href="mailto:contato@exemplo.com"&gt;contato@exemplo.com&lt;/a&gt;
+&lt;a href="tel:+5562999991234"&gt;(62) 99999-1234&lt;/a&gt;</pre>
+      </div>
+    </section>
+
+    <!-- 5. IMAGENS -->
+    <section id="sec-imagens" class="topico">
+      <h2>5. Imagens, Legendas e Atributo Alt</h2>
+
+      <div class="item-guia">
+        <h3>5.1 Inserção de Imagens e Acessibilidade (alt)</h3>
+        <p>Toda tag <code>&lt;img&gt;</code> exige o atributo <code>src</code> (caminho do arquivo) e o atributo <code>alt</code> (texto alternativo descritivo para leitores de tela e casos em que a imagem não carregue). No HTML5, não use atributos antigos como <code>border</code>, <code>hspace</code> ou <code>vspace</code>.</p>
+        <pre>&lt;img src="foto-ambiente.jpg" alt="Salão principal com mesas compartilhadas"&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>5.2 Agrupamento de Imagem com Legenda (&lt;figure&gt; e &lt;figcaption&gt;)</h3>
+        <p>Quando uma imagem ou ilustração possuir uma legenda explicativa associada, envolva ambos na tag semântica <code>&lt;figure&gt;</code> e escreva o texto da legenda dentro de <code>&lt;figcaption&gt;</code>.</p>
+        <pre>&lt;figure&gt;
+  &lt;img src="sala-reuniao.jpg" alt="Sala de reunião climatizada"&gt;
+  &lt;figcaption&gt;Sala privativa para até 6 pessoas.&lt;/figcaption&gt;
+&lt;/figure&gt;</pre>
+      </div>
+    </section>
+
+    <!-- 6. TABELAS -->
+    <section id="sec-tabelas" class="topico">
+      <h2>6. Tabelas Estruturadas e Zebradas</h2>
+
+      <div class="item-guia">
+        <h3>6.1 Estrutura Semântica de Tabela (&lt;table&gt;, &lt;thead&gt;, &lt;tbody&gt;)</h3>
+        <p>Organize dados tabulares (planos, horários, cronogramas e valores) separando o cabeçalho em <code>&lt;thead&gt;</code> (usando células <code>&lt;th&gt;</code>) e os dados em <code>&lt;tbody&gt;</code> (usando linhas <code>&lt;tr&gt;</code> e células <code>&lt;td&gt;</code>). Não utilize atributos antigos como <code>border="1"</code>, <code>cellpadding</code> ou <code>bgcolor</code> no HTML.</p>
+        <pre>&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Plano&lt;/th&gt;
+      &lt;th&gt;Período&lt;/th&gt;
+      &lt;th&gt;Valor&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Diária&lt;/td&gt;
+      &lt;td&gt;1 dia&lt;/td&gt;
+      &lt;td&gt;R$ 45,00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>6.2 Estilização de Bordas e Linhas Alternadas (Zebra) no CSS</h3>
+        <p>Aplique <code>border-collapse: collapse</code> na tabela para unir as bordas das células e use o seletor <code>tbody tr:nth-child(even)</code> para alternar a cor de fundo das linhas pares.</p>
+        <pre>table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #CCCCCC;
+  padding: 10px;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #F4F4F4;
+}</pre>
+      </div>
+    </section>
+
+    <!-- 7. FORMULÁRIOS -->
+    <section id="sec-formularios" class="topico">
+      <h2>7. Formulários, Inputs e Validação HTML5</h2>
+
+      <div class="item-guia">
+        <h3>7.1 Associação Correta entre &lt;label&gt; e Campos</h3>
+        <p>Todo campo de formulário deve possuir uma etiqueta <code>&lt;label&gt;</code> vinculada pelo atributo <code>for</code> com o mesmo valor do <code>id</code> do campo. Isso melhora a acessibilidade e permite clicar no texto para focar o campo.</p>
+        <pre>&lt;label for="nome"&gt;Nome Completo:&lt;/label&gt;
+&lt;input type="text" id="nome" name="nome" required&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>7.2 Novos Tipos de Campos do HTML5 (email, tel, number, date)</h3>
+        <p>O HTML5 introduziu tipos específicos para o atributo <code>type</code> que ativam teclados adequados no celular e validação automática no navegador:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Tipo (type)</th>
+              <th>Finalidade</th>
+              <th>Exemplo de Uso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>type="email"</code></td>
+              <td>Valida formato de endereço de e-mail</td>
+              <td><code>&lt;input type="email" required&gt;</code></td>
+            </tr>
+            <tr>
+              <td><code>type="tel"</code></td>
+              <td>Campo para telefone / WhatsApp</td>
+              <td><code>&lt;input type="tel" placeholder="(62) 99999-0000"&gt;</code></td>
+            </tr>
+            <tr>
+              <td><code>type="number"</code></td>
+              <td>Valores numéricos com <code>min</code>, <code>max</code> e <code>step</code></td>
+              <td><code>&lt;input type="number" min="1" max="10"&gt;</code></td>
+            </tr>
+            <tr>
+              <td><code>type="date"</code></td>
+              <td>Seletor nativo de data do calendário</td>
+              <td><code>&lt;input type="date"&gt;</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="item-guia">
+        <h3>7.3 Atributos Nativos de Validação e Auxílio (required, placeholder, pattern, maxlength)</h3>
+        <p>O HTML5 valida formulários sem necessidade de JavaScript por meio de atributos nativos:</p>
+        <p>• <code>required</code>: impede o envio se o campo estiver vazio.<br>
+           • <code>placeholder</code>: exibe um texto de exemplo dentro do campo antes da digitação.<br>
+           • <code>maxlength</code>: limita o número máximo de caracteres (funciona em <code>&lt;input&gt;</code> e <code>&lt;textarea&gt;</code>).<br>
+           • <code>pattern</code>: valida o texto digitado usando uma expressão regular.</p>
+        <pre>&lt;label for="cep"&gt;CEP:&lt;/label&gt;
+&lt;input type="text" id="cep" name="cep" placeholder="00000-000" pattern="\d{5}-?\d{3}" required&gt;</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>7.4 Área de Texto (&lt;textarea&gt;), Lista de Seleção (&lt;select&gt;) e Agrupamento (&lt;fieldset&gt;)</h3>
+        <p>Use <code>&lt;textarea&gt;</code> para mensagens longas de múltiplas linhas, <code>&lt;select&gt;</code> com <code>&lt;option&gt;</code> para listas fechadas de opções e <code>&lt;fieldset&gt;</code> com <code>&lt;legend&gt;</code> para agrupar blocos de campos relacionados.</p>
+        <pre>&lt;fieldset&gt;
+  &lt;legend&gt;Dados de Atendimento&lt;/legend&gt;
+  &lt;label for="categoria"&gt;Categoria:&lt;/label&gt;
+  &lt;select id="categoria" name="categoria"&gt;
+    &lt;option value="suporte"&gt;Suporte Técnico&lt;/option&gt;
+    &lt;option value="orcamento"&gt;Orçamento&lt;/option&gt;
+  &lt;/select&gt;
+
+  &lt;label for="mensagem"&gt;Mensagem:&lt;/label&gt;
+  &lt;textarea id="mensagem" name="mensagem" rows="4" required&gt;&lt;/textarea&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/fieldset&gt;</pre>
+      </div>
+    </section>
+
+    <!-- 8. ELEMENTOS INTERATIVOS -->
+    <section id="sec-interativos" class="topico">
+      <h2>8. Acordeão Nativo (&lt;details&gt; e &lt;summary&gt;)</h2>
+
+      <div class="item-guia">
+        <h3>8.1 Criar Perguntas Frequentes (FAQ) Expansíveis sem JavaScript</h3>
+        <p>Conforme a especificação HTML5, a combinação das tags <code>&lt;details&gt;</code> e <code>&lt;summary&gt;</code> cria um bloco expansível nativo. O texto dentro de <code>&lt;summary&gt;</code> fica sempre visível como título clicável, enquanto o restante do conteúdo fica oculto até o usuário clicar.</p>
+        <pre>&lt;details&gt;
+  &lt;summary&gt;O serviço possui taxa de adesão?&lt;/summary&gt;
+  &lt;p&gt;Não. O cadastro e o uso inicial são totalmente gratuitos.&lt;/p&gt;
+&lt;/details&gt;</pre>
+      </div>
+    </section>
+
+    <!-- 9. CSS BASE -->
+    <section id="sec-css-base" class="topico">
+      <h2>9. Box Model, Variáveis CSS e Cores Sólidas</h2>
+
+      <div class="item-guia">
+        <h3>9.1 Reset Básico e box-sizing: border-box</h3>
+        <p>Por padrão, o navegador soma <code>padding</code> e <code>border</code> à largura total dos elementos, quebrando colunas lado a lado. A regra <code>box-sizing: border-box</code> garante que bordas e espaçamentos internos sejam contabilizados dentro da largura definida.</p>
+        <pre>* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>9.2 Centralização da Página com Container</h3>
+        <p>Para evitar que textos fiquem esticados de ponta a ponta em monitores grandes, envolva o conteúdo em uma classe <code>.container</code> com largura máxima e margens laterais automáticas.</p>
+        <pre>.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>9.3 Variáveis CSS no Seletor :root</h3>
+        <p>Centralize a paleta de cores sólidas no topo do arquivo CSS usando propriedades customizadas (<code>--nome-variavel</code>) dentro de <code>:root</code> e reutilize-as com a função <code>var()</code>.</p>
+        <pre>:root {
+  --cor-principal: #0A2540;
+  --cor-fundo: #FFFFFF;
+  --cor-texto: #111111;
+}
+
+header {
+  background-color: var(--cor-principal);
+  color: var(--cor-fundo);
+}</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>9.4 Estilização de Botões Sólidos e Contorno</h3>
+        <p>Estilize links (<code>&lt;a&gt;</code>) e botões (<code>&lt;button&gt;</code>) como blocos clicáveis usando <code>display: inline-block</code>, preenchimento interno (<code>padding</code>), cores sólidas de alto contraste e remoção do sublinhado padrão.</p>
+        <pre>.botao-solido {
+  display: inline-block;
+  background-color: #0056B3;
+  color: #FFFFFF;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.botao-contorno {
+  display: inline-block;
+  background-color: #FFFFFF;
+  color: #0056B3;
+  padding: 10px 22px;
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid #0056B3;
+}</pre>
+      </div>
+    </section>
+
+    <!-- 10. LAYOUT E RESPONSIVIDADE -->
+    <section id="sec-layout" class="topico">
+      <h2>10. Flexbox, CSS Grid e Responsividade</h2>
+
+      <div class="item-guia">
+        <h3>10.1 Alinhamento Horizontal com Flexbox (Menus, Cabeçalhos e Cards)</h3>
+        <p>Aplique <code>display: flex</code> no elemento pai para alinhar itens lado a lado. Use <code>justify-content: space-between</code> para afastar logotipo e menu, <code>align-items: center</code> para centralizar verticalmente e <code>gap</code> para definir o espaçamento entre os itens.</p>
+        <pre>.cabecalho-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.colunas-flex {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 240px;
+}</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>10.2 Grade de Colunas com CSS Grid</h3>
+        <p>Para galerias de projetos ou grades simétricas de 2 ou 3 colunas, utilize <code>display: grid</code> com <code>grid-template-columns: repeat(3, 1fr)</code> e espaçamento definido por <code>gap</code>.</p>
+        <pre>.grade-3-colunas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}</pre>
+      </div>
+
+      <div class="item-guia">
+        <h3>10.3 Adaptação para Telas Menores (@media)</h3>
+        <p>Utilize Media Queries ao final do arquivo CSS para reorganizar colunas lado a lado em uma única coluna vertical quando a largura da tela for menor que 768 pixels.</p>
+        <pre>@media (max-width: 768px) {
+  .grade-3-colunas {
+    grid-template-columns: 1fr;
+  }
+
+  .colunas-flex {
+    flex-direction: column;
+  }
+}</pre>
+      </div>
+    </section>
+
+    <!-- 11. BOAS PRÁTICAS W3C -->
+    <section id="sec-boas-praticas" class="topico">
+      <h2>11. Atributos e Elementos Descontinuados no HTML5 (Padrão W3C)</h2>
+
+      <div class="item-guia">
+        <h3>11.1 O que NÃO usar no código HTML5</h3>
+        <p>Para manter a separação total entre estrutura e formatação e garantir compatibilidade com os motores de renderização modernos, nunca utilize tags puramente visuais ou atributos obsoletos do HTML4 no código HTML — toda aparência deve ser feita exclusivamente no arquivo CSS:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Recurso Obsoleto (Proibido)</th>
+              <th>Substituição Correta no HTML5 / CSS3</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>&lt;center&gt;</code>, <code>&lt;font&gt;</code>, <code>&lt;big&gt;</code>, <code>&lt;strike&gt;</code>, <code>&lt;u&gt;</code></td>
+              <td>CSS: <code>text-align: center</code>, <code>font-family</code>, <code>font-size</code>, <code>text-decoration</code></td>
+            </tr>
+            <tr>
+              <td>Atributo <code>align</code> em <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>, <code>&lt;table&gt;</code></td>
+              <td>CSS: <code>text-align</code> ou Flexbox / Grid</td>
+            </tr>
+            <tr>
+              <td>Atributos <code>bgcolor</code> e <code>background</code></td>
+              <td>CSS: <code>background-color</code></td>
+            </tr>
+            <tr>
+              <td>Atributos <code>border</code>, <code>cellpadding</code>, <code>cellspacing</code> em <code>&lt;table&gt;</code></td>
+              <td>CSS: <code>border</code>, <code>border-collapse: collapse</code> e <code>padding</code> em <code>th, td</code></td>
+            </tr>
+            <tr>
+              <td>Atributo <code>width</code> e <code>height</code> em tabelas e <code>&lt;hr&gt;</code></td>
+              <td>CSS: <code>width</code> e <code>height</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>Documentação de Referência — Desenvolvimento Web com HTML5 e CSS3</p>
+    </footer>
+  </div>
+</body>
+</html>

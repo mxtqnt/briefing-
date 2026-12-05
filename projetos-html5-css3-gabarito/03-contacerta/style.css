@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FFFFFF;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.topo {
+  border-bottom: 2px solid #2E7D32;
+  padding: 16px 0;
+  margin-bottom: 30px;
+}
+
+.topo h1 {
+  color: #2E7D32;
+}
+
+.apresentacao {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.texto-hero {
+  flex: 2;
+  min-width: 280px;
+}
+
+.texto-hero h2 {
+  margin-bottom: 12px;
+}
+
+.links-lojas {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-verde {
+  background-color: #2E7D32;
+  color: #FFFFFF;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn-contorno {
+  border: 2px solid #2E7D32;
+  color: #2E7D32;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.caixa-ilustrativa {
+  flex: 1;
+  min-width: 220px;
+  border: 2px solid #2E7D32;
+  padding: 20px;
+  background-color: #F1F8E9;
+}
+
+.passos, .faq {
+  margin-bottom: 36px;
+}
+
+.passos h2, .faq h2 {
+  color: #2E7D32;
+  margin-bottom: 14px;
+}
+
+.lista-passos {
+  padding-left: 20px;
+}
+
+.lista-passos li {
+  margin-bottom: 8px;
+}
+
+details {
+  border: 1px solid #CCCCCC;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details p {
+  margin-top: 8px;
+}
+
+.download-box {
+  border: 1px solid #2E7D32;
+  padding: 24px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.download-box p {
+  margin: 8px 0 16px 0;
+}
+
+.rodape {
+  border-top: 1px solid #CCCCCC;
+  text-align: center;
+  padding: 16px;
+}

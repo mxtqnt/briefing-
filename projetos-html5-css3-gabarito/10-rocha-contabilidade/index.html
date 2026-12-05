@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rocha Contabilidade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <h1>Rocha Contabilidade</h1>
+      <p>Assessoria contábil, fiscal e abertura de empresas para MEI e Microempresas</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="bloco">
+      <h2>Quem Somos</h2>
+      <p>Escritório especializado no atendimento a comerciantes, prestadores de serviços e profissionais liberais que buscam regularidade fiscal e organização financeira.</p>
+    </section>
+
+    <section class="bloco">
+      <h2>Serviços Oferecidos</h2>
+      <div class="duas-colunas">
+        <div class="caixa">
+          <h3>Abertura e Alteração de Empresa</h3>
+          <p>Registro na Junta Comercial, emissão de CNPJ, Inscrição Municipal e alvará de funcionamento.</p>
+        </div>
+        <div class="caixa">
+          <h3>Departamento Fiscal e Pessoal</h3>
+          <p>Apuração de impostos do Simples Nacional, folha de pagamento, pró-labore e obrigações anuais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>Documentos Básicos para Abertura</h2>
+      <ul>
+        <li>RG e CPF (ou CNH) dos sócios</li>
+        <li>Comprovante de endereço residencial</li>
+        <li>IPTU do imóvel onde a empresa será registrada</li>
+      </ul>
+    </section>
+
+    <section class="bloco">
+      <h2>Fale com um Contador</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Dados para Contato</legend>
+          <div class="campo">
+            <label for="nome-cliente">Seu Nome:</label>
+            <input type="text" id="nome-cliente" name="nome" required>
+          </div>
+          <div class="campo">
+            <label for="tipo-empresa">Porte Atual:</label>
+            <select id="tipo-empresa" name="porte">
+              <option value="abrir">Quero abrir uma empresa</option>
+              <option value="mei">Sou MEI</option>
+              <option value="me">Sou Microempresa (ME)</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="email-cliente">E-mail:</label>
+            <input type="email" id="email-cliente" name="email" required>
+          </div>
+          <button type="submit" class="btn-verde">Solicitar Atendimento</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Rocha Contabilidade - CRC Ativo - Atendimento Empresarial</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hub de Projetos HTML5 e CSS3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border-radius: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFFFFF;
+      color: #000000;
+      line-height: 1.5;
+      padding: 32px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      border: 2px solid #000000;
+      padding: 24px;
+      margin-bottom: 24px;
+      background-color: #FFFFFF;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .apoio-links {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .apoio-links a {
+      display: inline-block;
+      background-color: #000000;
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 10px 18px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 2px solid #000000;
+    }
+
+    .apoio-links a:hover {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+
+    .grid-projetos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .grid-btn {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 2px solid #000000;
+      background-color: #FFFFFF;
+      color: #000000;
+      text-decoration: none;
+      padding: 20px;
+      min-height: 140px;
+    }
+
+    .grid-btn:hover {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+
+    .grid-btn .tag {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .grid-btn strong {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .grid-btn .path {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12px;
+    }
+
+    footer {
+      border-top: 2px solid #000000;
+      margin-top: 32px;
+      padding-top: 16px;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 850px) {
+      .grid-projetos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 550px) {
+      .grid-projetos {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Projetos Web — HTML5 &amp; CSS3 (Gabaritos)</h1>
+      <p>Selecione um dos 12 projetos abaixo para visualizar a página implementada ou acesse os materiais de apoio.</p>
+      <div class="apoio-links">
+        <a href="inicial.html">Abrir Código Esqueleto (inicial.html)</a>
+        <a href="doc.html">Abrir Documentação e Guia Técnico (doc.html)</a>
+      </div>
+    </header>
+
+    <main class="grid-projetos">
+      <a href="01-tasksimples/index.html" class="grid-btn">
+        <span class="tag">01 • Tecnologia</span>
+        <strong>TaskSimples - Gestão de Tarefas</strong>
+        <span class="path">01-tasksimples/index.html</span>
+      </a>
+      <a href="02-infofix/index.html" class="grid-btn">
+        <span class="tag">02 • Tecnologia</span>
+        <strong>InfoFix - Suporte Técnico de TI</strong>
+        <span class="path">02-infofix/index.html</span>
+      </a>
+      <a href="03-contacerta/index.html" class="grid-btn">
+        <span class="tag">03 • Tecnologia</span>
+        <strong>ContaCerta App - Controle Financeiro</strong>
+        <span class="path">03-contacerta/index.html</span>
+      </a>
+      <a href="04-portfolio-dev/index.html" class="grid-btn">
+        <span class="tag">04 • Computação</span>
+        <strong>Rafael Costa - Desenvolvedor Front-end</strong>
+        <span class="path">04-portfolio-dev/index.html</span>
+      </a>
+      <a href="05-guiabash/index.html" class="grid-btn">
+        <span class="tag">05 • Computação</span>
+        <strong>GuiaBash - Documentação de Comandos Linux</strong>
+        <span class="path">05-guiabash/index.html</span>
+      </a>
+      <a href="06-clube-codigo/index.html" class="grid-btn">
+        <span class="tag">06 • Computação</span>
+        <strong>Clube do Código - Grupo de Estudos</strong>
+        <span class="path">06-clube-codigo/index.html</span>
+      </a>
+      <a href="07-webbase-curso/index.html" class="grid-btn">
+        <span class="tag">07 • Educação</span>
+        <strong>Escola WebBase - Curso Básico de HTML e CSS</strong>
+        <span class="path">07-webbase-curso/index.html</span>
+      </a>
+      <a href="08-biblioteca-saber/index.html" class="grid-btn">
+        <span class="tag">08 • Educação</span>
+        <strong>Biblioteca Comunitária Saber Livre</strong>
+        <span class="path">08-biblioteca-saber/index.html</span>
+      </a>
+      <a href="09-prof-marcos/index.html" class="grid-btn">
+        <span class="tag">09 • Educação</span>
+        <strong>Prof. Marcos Silva - Aulas Particulares de Matemática</strong>
+        <span class="path">09-prof-marcos/index.html</span>
+      </a>
+      <a href="10-rocha-contabilidade/index.html" class="grid-btn">
+        <span class="tag">10 • Negócios</span>
+        <strong>Rocha Contabilidade - Escritório Contábil</strong>
+        <span class="path">10-rocha-contabilidade/index.html</span>
+      </a>
+      <a href="11-ponto-trabalho/index.html" class="grid-btn">
+        <span class="tag">11 • Negócios</span>
+        <strong>Ponto de Trabalho - Espaço de Coworking</strong>
+        <span class="path">11-ponto-trabalho/index.html</span>
+      </a>
+      <a href="12-rumo-gestao/index.html" class="grid-btn">
+        <span class="tag">12 • Negócios</span>
+        <strong>Rumo Gestão Empresarial - Consultoria</strong>
+        <span class="path">12-rumo-gestao/index.html</span>
+      </a>
+    </main>
+
+    <footer>
+      <p>Material Didático — Desenvolvimento de Interfaces Web com HTML5 e CSS3</p>
+    </footer>
+  </div>
+</body>
+</html>

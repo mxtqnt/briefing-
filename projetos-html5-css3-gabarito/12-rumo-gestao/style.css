@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cor-primaria: #0A2540;
+  --cor-fundo: #FFFFFF;
+  --cor-borda: #CCCCCC;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cor-fundo);
+  color: #111111;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.cabecalho {
+  background-color: var(--cor-primaria);
+  color: #FFFFFF;
+  padding: 28px 0;
+  margin-bottom: 28px;
+}
+
+.secao {
+  padding: 16px 0;
+}
+
+.secao h2 {
+  color: var(--cor-primaria);
+  margin-bottom: 12px;
+}
+
+ul, ol {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--cor-borda);
+  margin: 12px 0;
+}
+
+.campo {
+  margin-bottom: 12px;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--cor-borda);
+}
+
+.btn-azul {
+  background-color: var(--cor-primaria);
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.rodape {
+  background-color: var(--cor-primaria);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 30px;
+}
